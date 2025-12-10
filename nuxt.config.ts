@@ -8,6 +8,17 @@ export default defineNuxtConfig({
   modules: [
     '@nuxt/fonts',
   ],
+  fonts: {
+    families: [
+      { 
+        name: 'Source Code Pro', 
+        provider: 'google',
+        // 'swap' = text visible immediately (flicker)
+        // 'block' = text invisible until loaded (no flicker, but slight delay)
+        display: 'swap', 
+      }
+    ]
+  },
   vite: {
     plugins: [
       tailwindcss(),

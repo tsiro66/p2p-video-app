@@ -1,2 +1,6 @@
 @import "tailwindcss";
-@import 'primeicons/primeicons.css';
+
+@theme {
+  /* Define a utility class called 'font-code' */
+  --font-code: "Source Code Pro", monospace;
+}
